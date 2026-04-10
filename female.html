@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Female Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="female-bg">
+
+<div class="female-card">
+
+  <h2>Women Safety Dashboard 👩</h2>
+
+  <button class="sos-btn" onclick="sendSOS()">SOS</button>
+
+  <p id="locationStatus"></p>
+
+  <input type="file" id="imageInput" accept="image/*" capture="environment" onchange="previewImage(event)">
+
+  <img id="preview" class="preview-img">
+
+  <h3>Your Alert History</h3>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Status</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody id="historyBody"></tbody>
+  </table>
+
+  <button onclick="logout()">Logout</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

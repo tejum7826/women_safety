@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Women Safety Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-bg">
+
+<div class="container">
+    <h2>Register</h2>
+
+    <form onsubmit="register(event)">
+    
+    <input type="text" id="name" placeholder="Full Name" required>
+
+    <input type="email" id="email" placeholder="Email"
+           pattern="^[a-zA-Z0-9._%+-]+@gmail\.com$"
+           title="Enter valid Gmail (example@gmail.com)"
+           required>
+
+    <input type="password" id="password" placeholder="password"
+           pattern="^(?=.*[A-Z])(?=.*[0-9])(?=.*[@$!%*?&]).{8,}$"
+           title="Min 8 chars, 1 uppercase, 1 number, 1 special char"
+           required>
+
+    <select id="role" required>
+        <option value="">Select Role</option>
+        <option value="female">Female Client</option>
+        <option value="police">Police</option>
+    </select>
+
+    <button type="submit">Register</button>
+
+    </form>
+
+    <p>Already have account? <a href="login.html">Login</a></p>
+</div>
+
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+<!-- Your JS -->
+<script src="script.js"></script>
+</body>
+</html>
